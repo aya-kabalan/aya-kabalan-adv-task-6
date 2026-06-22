@@ -1,0 +1,54 @@
+.hero{
+    display: flex;
+    justify-content: center;
+}
+.key {
+    background-color: #8EADD5 !important;
+    border: none !important;
+    padding: 10px 25px !important;
+    border-radius: 5px !important;
+    color: white !important;
+    transition: 0.3s;
+}
+
+.key:hover {
+    background-color: #8EADD5 !important; 
+}
+.carousel-control-prev,
+.carousel-control-next {
+    display: none !important;
+}
+.carousel-indicators {
+    position:absolute !important;
+    top: 120px !important;  
+}
+
+.carousel-indicators button {
+    width: 12px !important;
+    height: 12px !important;
+    border-radius: 50% !important;
+    background-color: #d1d1d1 !important; 
+    border: none !important;
+    margin: 190px 8px !important;
+    opacity: 1 !important;
+}
+.carousel-indicators button.active {
+    background-color: #8EADD5 !important;
+}
+.custom-card {
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.05) !important;
+    border-radius: 15px !important;
+    transition: all 0.3s ease-in-out;
+}
+.custom-card:hover {
+    box-shadow: 0px 8px 30px rgba(0, 0, 0, 0.1) !important;
+}
+@media (max-width: 992px){
+        .carousel-indicators{
+            top: 80px !important; 
+        }
+        
+}
+
+    
+
